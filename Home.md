@@ -32,17 +32,18 @@ First one is admin, second one is article and the last one is blog list.
     4. Go to **Database **-> **Rules**
        Create the following rule (where UID is the user id you pasted earlier):
 
-`{
-  "rules": {`
-    `".read": true,`
-    `".write": false,`
-    `"posts": {`
-        `".write": "auth.uid === 'UID'",`
-        `".indexOn": ["order"]`
-    `}`
-  `}`
-`}`
-
-      This also ads an index to order. This allows for indexing the database because posts are listed backwards on this field
+```json
+{
+  "rules": {
+    ".read": true,
+    ".write": false,
+    "posts": {
+        ".write": "auth.uid === 'UID'",
+        ".indexOn": ["order"]
+    }
+  }
+}
+```
+This also ads an index to order. This allows for indexing the database because posts are listed backwards on this field
  
 If you would like to help in developing some more blocks like this (I would really appreciate some help regarding the design), please contact me.
