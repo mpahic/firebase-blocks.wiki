@@ -31,6 +31,7 @@ After you login in Firebase console Authentication -> Users you user will appear
 Copy User UID - you will need it shortly
 Go to Database -> Rules
 Create the following rule (where UID is the user id you pasted earlier):
+
 `{`
   `"rules": {`
     `".read": true,`
@@ -41,6 +42,7 @@ Create the following rule (where UID is the user id you pasted earlier):
     `}`
   `}`
 `}`
+
 This also ads an index to order. This allows for indexing the database because posts are listed backwards on this field
  
 If you would like to help in developing some more blocks like this (I would really appreciate some help regarding the design), please contact me.
