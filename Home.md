@@ -32,8 +32,8 @@ First one is admin, second one is article and the last one is blog list.
     4. Go to **Database **-> **Rules**
        Create the following rule (where UID is the user id you pasted earlier):
 
-`{`
-  `"rules": {`
+`{
+  "rules": {`
     `".read": true,`
     `".write": false,`
     `"posts": {`
