@@ -23,14 +23,14 @@ Now when editing the site you can add new Firebase blocks. You can find them und
 First one is admin, second one is article and the last one is blog list.
  
 Please note:
-When adding blog list block, you must define a page where article itself can be read by clicking on Read more button
-To successfully write an article to Firebase you must set read privileges. Since anyone who has google account can login to your page, you must somehow restrict access. 
-First you must enable google login under Authentication -> Sign in Method in Firebase console
-Login into your published site
-After you login in Firebase console Authentication -> Users you user will appear here
-Copy User UID - you will need it shortly
-Go to Database -> Rules
-Create the following rule (where UID is the user id you pasted earlier):
+1. When adding blog list block, you must define a page where article itself can be read by clicking on **Read more** button
+2. To successfully write an article to Firebase you must set read privileges. Since anyone who has google account can login to your page, you must somehow restrict access. 
+    1. First you must enable google login under Authentication -> Sign in Method in Firebase console
+    2. Login into your published site
+    3. After you login in Firebase console Authentication -> Users you user will appear here
+       Copy User UID - you will need it shortly
+    4. Go to Database -> Rules
+       Create the following rule (where UID is the user id you pasted earlier):
 
 `{`
   `"rules": {`
@@ -43,6 +43,6 @@ Create the following rule (where UID is the user id you pasted earlier):
   `}`
 `}`
 
-This also ads an index to order. This allows for indexing the database because posts are listed backwards on this field
+      This also ads an index to order. This allows for indexing the database because posts are listed backwards on this field
  
 If you would like to help in developing some more blocks like this (I would really appreciate some help regarding the design), please contact me.
