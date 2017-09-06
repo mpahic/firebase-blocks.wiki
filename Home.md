@@ -10,14 +10,14 @@ To successfully write an article to Firebase you would need to set access rights
 Hopefully you already have Mobirise installed. To add firebase-block plugin to your mobirise, download the plugin here first: firebase-blocks.mbrext
 
 After that open Themes and extensions and import the downloaded file. Firebase Block plugin should now appear in the list:
-![](https://firebasestorage.googleapis.com/v0/b/mpahic-1a040.appspot.com/o/blog%2Fmrfbtut1.png?alt=media&token=2f0b7600-cfdf-4c47-ba72-405858a08b23)
+![](https://firebasestorage.googleapis.com/v0/b/mpahic-1a040.appspot.com/o/blog%2Fmrfbtut11.png?alt=media&token=33dd5142-449f-4982-a281-4fb2f2705aac)
  
 Then first you have to add a Firebase snippet to your project. After creating your Firebase project you will need to get the snippet by simply clicking on web icon.
 ![](https://firebasestorage.googleapis.com/v0/b/mpahic-1a040.appspot.com/o/blog%2Fsplash.png?alt=media&token=5351edfe-6c82-4fde-ba66-ed9ca0016e49)
  
 Paste the snippet under Firebase snippet block that appears when you turn it on under Site settings
  
-![](https://firebasestorage.googleapis.com/v0/b/mpahic-1a040.appspot.com/o/blog%2Fmrfbtut2.png?alt=media&token=e3992e1a-87cf-4dfe-bbc3-a59e770c559f)
+![](https://firebasestorage.googleapis.com/v0/b/mpahic-1a040.appspot.com/o/blog%2Fmrfbtut21.png?alt=media&token=38514fcb-bbca-4bd0-a2fd-6af712946a8a)
  
 Now when editing the site you can add new Firebase blocks. You can find them under Ariticle category, or under Extension.
 First one is admin, second one is article and the last one is blog list.
