@@ -22,9 +22,12 @@ Paste the snippet under Firebase snippet block that appears when you turn it on 
 Now when editing the site you can add new Firebase blocks. You can find them under Ariticle category, or under Extension.
 First one is admin, second one is article and the last one is blog list.
  
-### Please note:
-1. When adding blog list block, you must define a page where article itself can be read by clicking on **Read more** button
-2. To successfully write an article to Firebase you must set read privileges. Since anyone who has google account can login to your page, you must somehow restrict access. 
+
+### Please note 
+When adding blog list block, you must define a page where article itself can be read by clicking on **Read more** button
+
+### Firebase setup:
+To successfully write an article to Firebase you must set read privileges. Since anyone who has google account can login to your page, you must somehow restrict access. 
     1. First you must enable google login under **Authentication **-> **Sign in Method** in Firebase console
 ![](https://firebasestorage.googleapis.com/v0/b/mpahic-1a040.appspot.com/o/blog%2Ffirebase-auth.png?alt=media&token=cf8b1cef-3f79-471b-834c-8a4aeab50ae1)
     2. Login into your published site Admin (this will create a user in your console)
